@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- js -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="calculator">
+        <input class="display" readonly value="0" />
+        <div class="calc-btns">
+          <div class="btns">
+            <button class="sp" onclick="ClearDisplay()">C</button>
+            <button class="sp" onclick="removelast()">del</button>
+            <button class="sp" onclick="addNum('%')">%</button>
+            <button class="sp-r" onclick="addNum('/')">/</button>
+          </div>
+          <div class="btns">
+            <button onclick="addNum('1')">1</button>
+            <button onclick="addNum('2')">2</button>
+            <button onclick="addNum('3')">3</button>
+            <button class="sp-r" onclick="addNum('+')">+</button>
+          </div>
+          <div class="btns">
+            <button onclick="addNum('4')">4</button>
+            <button onclick="addNum('5')">5</button>
+            <button onclick="addNum('6')">6</button>
+            <button class="sp-r" onclick="addNum('-')">-</button>
+          </div>
+          <div class="btns">
+            <button onclick="addNum('7')">7</button>
+            <button onclick="addNum('8')">8</button>
+            <button onclick="addNum('9')">9</button>
+            <button class="sp-r" onclick="addNum('*')">×</button>
+          </div>
+          <div class="btns">
+            <button onclick="addNum('0')">0</button>
+            <button onclick="addNum('00')">00</button>
+            <button class="sp-r" onclick="addNum('.')">.</button>
+            <button class="sp-r" onclick="Caluculate()">=</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="index.js" defer></script>
+  </body>
+</html>
