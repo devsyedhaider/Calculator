@@ -15,38 +15,40 @@
     <title>calculator</title>
   </head>
   <body>
+    <!-- Container -->
     <div class="container">
+      <!-- Calculator -->
+
       <div class="calculator">
+        <!-- Display bar -->
+
         <input class="display" readonly value="0" />
+
+        <!-- Calc Body -->
+
         <div class="calc-btns">
+          <!-- Calc btns -->
+
           <div class="btns">
             <button class="sp" onclick="ClearDisplay()">C</button>
             <button class="sp" onclick="removelast()">del</button>
-            <button class="sp" onclick="addNum('%')">%</button>
-            <button class="sp-r" onclick="addNum('/')">/</button>
-          </div>
-          <div class="btns">
-            <button onclick="addNum('1')">1</button>
-            <button onclick="addNum('2')">2</button>
-            <button onclick="addNum('3')">3</button>
-            <button class="sp-r" onclick="addNum('+')">+</button>
-          </div>
-          <div class="btns">
-            <button onclick="addNum('4')">4</button>
-            <button onclick="addNum('5')">5</button>
-            <button onclick="addNum('6')">6</button>
-            <button class="sp-r" onclick="addNum('-')">-</button>
-          </div>
-          <div class="btns">
-            <button onclick="addNum('7')">7</button>
-            <button onclick="addNum('8')">8</button>
-            <button onclick="addNum('9')">9</button>
-            <button class="sp-r" onclick="addNum('*')">×</button>
-          </div>
-          <div class="btns">
-            <button onclick="addNum('0')">0</button>
-            <button onclick="addNum('00')">00</button>
-            <button class="sp-r" onclick="addNum('.')">.</button>
+            <button class="sp">%</button>
+            <button class="sp-r">/</button>
+            <button>1</button>
+            <button>2</button>
+            <button>3</button>
+            <button class="sp-r">+</button>
+            <button>4</button>
+            <button>5</button>
+            <button>6</button>
+            <button class="sp-r">-</button>
+            <button>7</button>
+            <button>8</button>
+            <button>9</button>
+            <button class="sp-r">*</button>
+            <button>0</button>
+            <button>00</button>
+            <button class="sp-r">.</button>
             <button class="sp-r" onclick="Caluculate()">=</button>
           </div>
         </div>
